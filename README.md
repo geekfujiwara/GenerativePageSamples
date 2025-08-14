@@ -1,0 +1,2 @@
+# GenerativePageSamples
+GenerativePageの作成に利用できるサンプル集
